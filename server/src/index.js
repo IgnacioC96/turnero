@@ -2,6 +2,9 @@ import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import { pool } from './db/pool.js';
+import serviciosRouter from './routes/servicios.js';
+import disponibilidadRouter from './routes/disponibilidad.js';
+import turnosRouter from './routes/turnos.js';
 
 const app = express();
 
@@ -19,7 +22,9 @@ app.get('/api/health', async (req, res) => {
   }
 });
 
-// Acá van a ir las rutas: app.use('/api/servicios', serviciosRouter) ...
+app.use('/api/servicios', serviciosRouter);
+app.use('/api/disponibilidad', disponibilidadRouter);
+app.use('/api/turnos', turnosRouter);
 
 app.use((req, res) => {
   res.status(404).json({ error: 'Ruta no encontrada' });
