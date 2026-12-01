@@ -165,7 +165,10 @@ export default function Reservar() {
             {formatFecha(turno.fecha)} de {turno.hora_inicio} a {turno.hora_fin} hs
           </p>
           <p className="muted">Estado: {turno.estado}</p>
-          <Link to="/" className="btn">Volver al inicio</Link>
+          <div className="acciones-centro">
+            <Link to={`/mi-turno?codigo=${turno.codigo}`} className="btn btn-secundario">Ver mi turno</Link>
+            <Link to="/" className="btn">Volver al inicio</Link>
+          </div>
         </div>
       )}
     </div>

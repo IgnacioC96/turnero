@@ -1,6 +1,7 @@
 import { Routes, Route, Link } from 'react-router-dom';
 import Home from './pages/Home.jsx';
 import Reservar from './pages/Reservar.jsx';
+import MiTurno from './pages/MiTurno.jsx';
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/reservar" element={<Reservar />} />
+          <Route path="/mi-turno" element={<MiTurno />} />
           <Route path="*" element={<p>Página no encontrada</p>} />
         </Routes>
       </main>
