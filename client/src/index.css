@@ -1,0 +1,69 @@
+:root {
+  --primario: #4f46e5;
+  --primario-osc: #4338ca;
+  --fondo: #f6f7fb;
+  --texto: #1f2937;
+  --muted: #6b7280;
+  --borde: #e5e7eb;
+  --error: #dc2626;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3 { margin: 0 0 .5rem; }
+
+.container { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem; }
+
+.header { background: white; border-bottom: 1px solid var(--borde); }
+.header-inner { display: flex; justify-content: space-between; align-items: center; padding-block: 1rem; }
+.header nav { display: flex; gap: 1rem; }
+.header a { color: var(--texto); text-decoration: none; font-weight: 500; }
+.logo { font-size: 1.25rem; font-weight: 700 !important; }
+
+.hero { text-align: center; padding: 2rem 1rem 2.5rem; }
+.hero p { color: var(--muted); margin-bottom: 1.25rem; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card { background: white; border: 1px solid var(--borde); border-radius: 12px; padding: 1.25rem; }
+.card-btn { text-align: left; cursor: pointer; font: inherit; color: inherit; }
+.card-btn:hover, .seleccionado { border-color: var(--primario); box-shadow: 0 0 0 2px var(--primario) inset; }
+
+.muted { color: var(--muted); }
+.precio { font-size: 1.25rem; font-weight: 700; margin: .5rem 0 1rem; }
+.error { background: #fef2f2; color: var(--error); padding: .75rem 1rem; border-radius: 8px; }
+.capitalizar::first-letter { text-transform: uppercase; }
+
+.btn {
+  display: inline-block; background: var(--primario); color: white; border: none;
+  padding: .7rem 1.25rem; border-radius: 8px; font: inherit; font-weight: 600;
+  cursor: pointer; text-decoration: none;
+}
+.btn:hover { background: var(--primario-osc); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-sm { padding: .5rem 1rem; font-size: .9rem; }
+.btn-secundario { background: white; color: var(--texto); border: 1px solid var(--borde); }
+.btn-secundario:hover { background: var(--fondo); }
+
+.wizard { max-width: 600px; margin: 0 auto; }
+.pasos { display: flex; gap: .5rem; list-style: none; padding: 0; margin-bottom: 1.5rem; counter-reset: paso; }
+.pasos li { flex: 1; padding: .5rem; text-align: center; border-bottom: 3px solid var(--borde); color: var(--muted); counter-increment: paso; }
+.pasos li::before { content: counter(paso) '. '; }
+.pasos li.activo { border-color: var(--primario); color: var(--primario); font-weight: 600; }
+
+.campo { display: flex; flex-direction: column; gap: .35rem; margin: 1rem 0; font-weight: 500; }
+.campo input, .campo select {
+  padding: .65rem .75rem; border: 1px solid var(--borde); border-radius: 8px; font: inherit;
+}
+
+.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: .5rem; margin: 1rem 0; }
+.slot { padding: .6rem; border: 1px solid var(--borde); background: white; border-radius: 8px; cursor: pointer; font: inherit; }
+.slot:hover { border-color: var(--primario); }
+.slot.seleccionado { background: var(--primario); color: white; }
+
+.acciones { display: flex; justify-content: space-between; margin-top: 1.5rem; }
+
+.confirmacion { text-align: center; }
+.codigo { font-size: 2rem; font-weight: 800; letter-spacing: .3rem; color: var(--primario); margin: .5rem 0 1rem; }
