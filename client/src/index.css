@@ -111,3 +111,23 @@ h1, h2, h3 { margin: 0 0 .5rem; }
 .tabla th { background: var(--fondo); font-size: .85rem; color: var(--muted); }
 .fila-cancelada td { opacity: .5; }
 .acciones-fila { display: flex; gap: .4rem; }
+
+.form-servicio { margin-bottom: 1.5rem; }
+.form-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1rem; }
+@media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
+
+.seccion { margin-bottom: 1.5rem; }
+.dia-fila {
+  display: flex; align-items: center; gap: 1rem; padding: .6rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+.dia-fila:last-of-type { margin-bottom: 1rem; }
+.dia-check { display: flex; align-items: center; gap: .5rem; width: 130px; font-weight: 500; }
+.dia-horas { display: flex; align-items: center; gap: .5rem; }
+.dia-horas input { padding: .4rem .5rem; border: 1px solid var(--borde); border-radius: 8px; font: inherit; }
+
+.lista-bloqueos { list-style: none; padding: 0; margin: 0; }
+.lista-bloqueos li {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: .6rem 0; border-bottom: 1px solid var(--borde);
+}
