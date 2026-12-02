@@ -2,6 +2,9 @@ import { Routes, Route, Link } from 'react-router-dom';
 import Home from './pages/Home.jsx';
 import Reservar from './pages/Reservar.jsx';
 import MiTurno from './pages/MiTurno.jsx';
+import RutaProtegida from './components/RutaProtegida.jsx';
+import Login from './pages/admin/Login.jsx';
+import Agenda from './pages/admin/Agenda.jsx';
 
 export default function App() {
   return (
@@ -21,6 +24,8 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/reservar" element={<Reservar />} />
           <Route path="/mi-turno" element={<MiTurno />} />
+          <Route path="/admin/login" element={<Login />} />
+          <Route path="/admin" element={<RutaProtegida><Agenda /></RutaProtegida>} />
           <Route path="*" element={<p>Página no encontrada</p>} />
         </Routes>
       </main>
