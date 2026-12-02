@@ -2,7 +2,7 @@
 
 Aplicación web para que un negocio (peluquería, consultorio, profesional independiente) reciba reservas de turnos online y las gestione desde un panel de administración.
 
-Proyecto final de **Desarrollo de Sistemas Web** — <Tu nombre y apellido>
+Proyecto final de **Desarrollo de Sistemas Web** — <Ignacio Campaniello>
 
 ## 🔗 Links
 
